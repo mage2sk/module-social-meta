@@ -6,6 +6,8 @@ It is aimed at merchants who share product, category and content pages on Facebo
 
 Product page: [kishansavaliya.com/magento-2-social-meta.html](https://kishansavaliya.com/magento-2-social-meta.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Emits `og:type`, `og:title`, `og:description`, `og:image`, `og:url`, `og:site_name` and `og:locale` on every storefront page.
@@ -143,7 +145,7 @@ Leave `Panth_Core` installed if other Panth extensions use it. The following dat
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-social-meta.html](https://kishansavaliya.com/magento-2-social-meta.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [github.com/mage2sk/module-social-meta/issues](https://github.com/mage2sk/module-social-meta/issues)
 
