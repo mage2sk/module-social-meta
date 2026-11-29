@@ -145,7 +145,7 @@ Leave `Panth_Core` installed if other Panth extensions use it. The following dat
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-social-meta.html](https://kishansavaliya.com/magento-2-social-meta.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [github.com/mage2sk/module-social-meta/issues](https://github.com/mage2sk/module-social-meta/issues)
 
